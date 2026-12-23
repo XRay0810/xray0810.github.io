@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>徐子锐的个人简历</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <nav class="topnav">
+    <a class="brand" href="#home">徐子锐</a>
+    <div class="nav-links">
+      <a href="#home">首页</a>
+      <div class="dropdown">
+        <button class="drop-btn">个人档案 ▾</button>
+        <div class="drop-menu">
+          <a href="#about">关于我</a>
+          <a href="#education">教育背景</a>
+          <a href="#plan">四年学业规划</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="drop-btn">专业能力 ▾</button>
+        <div class="drop-menu">
+          <a href="#skills">技能</a>
+          <a href="#honors">荣誉</a>
+          <a href="#" id="certNav">荣誉证书</a>
+        </div>
+      </div>
+      <a href="#contact">联系方式</a>
+      <a href="#guestbook">留言板</a>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="hero-top">
+      <img class="avatar" src="images/surveying-terrain.webp" alt="数字地形与全站仪">
+      <div class="hero-info">
+        <h1>徐子锐</h1>
+        <p>赣东学院 · 测绘工程专业大一学生 | 安徽宣城</p>
+        <p class="tagline">测绘工程在读 · AI 工具与 Agent 探索者 · 编程自学者</p>
+        <p class="typing-line">我正在<span id="typing"></span><span class="cursor">|</span></p>
+        <button id="helloBtn">点我打个招呼</button>
+        <p id="helloText"></p>
+      </div>
+      <div class="hero-stats">
+        <div><strong>2026</strong><span>入学年份</span></div>
+        <div><strong>测绘工程</strong><span>就读专业</span></div>
+        <div><strong>二级甲等</strong><span>普通话水平</span></div>
+      </div>
+    </div>
+    <canvas id="terrain" width="900" height="380"></canvas>
+    <p class="terrain-caption">数字地形 · 实时 3D 渲染（鼠标在图上上下左右移动试试）</p>
+    <div class="gallery">
+      <figure>
+        <img src="images/surveying-terrain.webp" alt="数字地形与全站仪">
+        <figcaption>数字地形 · 测绘</figcaption>
+      </figure>
+      <figure>
+        <img src="images/ai-agent-network.webp" alt="AI Agent 网络与数字城市">
+        <figcaption>智能测绘 · AI Agent</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <main class="layout">
+  <section id="about" class="card">
+    <h2>关于我</h2>
+    <p>我是徐子锐，来自安徽宣城，现就读于赣东学院测绘工程专业。测绘是一门和精确打交道的学科：一个坐标、一组高程、一次闭合差，都容不得马虎。这也塑造了我的做事方式——稳扎稳打，把每一步算清楚、做扎实。</p>
+    <p>课余时间，我对 AI 工具与 Agent 保持着浓厚兴趣，喜欢第一时间上手新工具、摸索新玩法，再把它们真正用进学习和日常里。我也在自学编程：你正在看的这个网站，就是我从零写出来的，页面上方那片可以转动的 3D 数字地形，也是用代码实时渲染的。</p>
+    <p>未来我希望把测绘的专业基础打牢，同时探索 AI 与编程在智能测绘中的应用，成为一个既懂专业、又懂技术的人。</p>
+  </section>
+
+  <section id="education" class="card">
+    <h2>教育背景</h2>
+    <ul class="timeline">
+      <li><strong>赣东学院</strong> 应用工程学院 · 测绘工程专业<span class="years">2026 — 至今</span></li>
+      <li><strong>上师三津中学</strong> · 高中<span class="years">2023 — 2026</span></li>
+      <li><strong>宁国市第一初级中学</strong> · 初中<span class="years">2020 — 2023</span></li>
+      <li><strong>宁国市东津小学</strong> · 小学<span class="years">2014 — 2020</span></li>
+    </ul>
+    <p>主修课程：</p>
+    <div class="tags"><span>高等数学</span><span>测量学</span><span>大学英语</span></div>
+    <h3 class="subhead">校园经历</h3>
+    <ul class="timeline compact">
+      <li>数学建模比赛小组 · 建模手</li>
+      <li>监测工程课题组成员</li>
+      <li>应用工程学院组织部成员</li>
+      <li>班级宣传委员</li>
+      <li>高中阶段任组织委员</li>
+    </ul>
+  </section>
+
+  <section id="skills" class="card">
+    <h2>技能</h2>
+    <p>熟练掌握水准仪、全站仪等常用测绘仪器的架设、观测与数据记录，能独立完成水准测量、导线测量与三角高程测量等外业工作；内业方面能使用 CASS、CAD 进行地形图绘制与编辑，并对观测数据进行整理、计算与精度检核。</p>
+    <div class="skill"><span>水准仪 / 全站仪操作</span><div class="bar"><i data-w="75"></i></div></div>
+    <div class="skill"><span>导线测量 / 三角高程测量</span><div class="bar"><i data-w="72"></i></div></div>
+    <div class="skill"><span>CASS 地形图绘制</span><div class="bar"><i data-w="62"></i></div></div>
+    <div class="skill"><span>CAD 绘图</span><div class="bar"><i data-w="65"></i></div></div>
+    <div class="skill"><span>Python</span><div class="bar"><i data-w="45"></i></div></div>
+    <div class="skill"><span>MathType 公式编辑</span><div class="bar"><i data-w="65"></i></div></div>
+    <div class="skill"><span>AI 工具与 Agent 应用</span><div class="bar"><i data-w="80"></i></div></div>
+  </section>
+
+  <section id="plan" class="card">
+    <h2>四年学业规划</h2>
+    <p>按测绘工程专业培养方案，核心课程逐年进阶（带 * 为专业选修）：</p>
+    <div class="plan-grid">
+      <div class="plan-year">
+        <h3>大一 · 打基础 <span>2026—2027</span></h3>
+        <div class="tags"><span>数字地形测量学</span><span>测绘学概论</span><span>高等数学（AI）</span><span>Python 程序设计</span><span>人工智能基础</span><span>大学物理</span><span>大学外语（AI）</span></div>
+      </div>
+      <div class="plan-year">
+        <h3>大二 · 强专业 <span>2027—2028</span></h3>
+        <div class="tags"><span>误差理论与测量平差</span><span>GNSS 原理及应用</span><span>摄影测量学</span><span>大地测量学基础</span><span>地图制图学基础</span><span>线性代数</span><span>概率论与数理统计</span><span>数字图像处理 *</span><span>无人机技术与法规 *</span></div>
+      </div>
+      <div class="plan-year">
+        <h3>大三 · 重应用 <span>2028—2029</span></h3>
+        <div class="tags"><span>工程测量学</span><span>遥感原理与应用</span><span>地理信息系统原理</span><span>三维激光扫描 *</span><span>工程变形监测 *</span><span>地籍调查学 *</span><span>测绘程序设计基础 *</span><span>国土空间规划概论 *</span></div>
+      </div>
+      <div class="plan-year">
+        <h3>大四 · 向智能 <span>2029—2030</span></h3>
+        <div class="tags"><span>无人机测绘及应用 *</span><span>三维空间建模基础 *</span><span>InSAR 原理与监测 *</span><span>地下工程测量 *</span><span>道路勘测设计 *</span><span>测绘专业英语 *</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="honors" class="card">
+    <h2>荣誉</h2>
+    <div class="tags"><span>高中校级奖学金</span><span>优秀共青团员</span><span>学习之星</span><span>进步之星</span><span>普通话二级甲等</span><span>校运会 30 米混合持球迎面接力第三名</span></div>
+    <p><button id="certBtn">查看荣誉证书</button></p>
+  </section>
+
+  <section id="contact" class="card">
+    <h2>联系方式</h2>
+    <p>邮箱：2571559344@qq.com</p>
+    <p>GitHub：<a href="https://github.com/XRay0810">github.com/XRay0810</a></p>
+  </section>
+
+  <section id="guestbook" class="card">
+    <h2>留言板</h2>
+    <p>路过的话，留一句话吧。</p>
+    <div class="gb-form">
+      <input id="gbName" type="text" maxlength="20" placeholder="你的名字（选填）">
+      <textarea id="gbText" maxlength="300" rows="3" placeholder="想说的话…"></textarea>
+      <button id="gbSend">留下留言</button>
+    </div>
+    <ul id="gbList" class="gb-list"></ul>
+  </section>
+  </main>
+  <div id="certModal" class="modal" aria-hidden="true">
+    <div class="modal-box">
+      <button id="certClose" class="modal-close" title="关闭">×</button>
+      <h2>荣誉证书</h2>
+      <div class="cert-gallery">
+        <figure>
+          <a href="images/cert-sports.jpg" target="_blank"><img src="images/cert-sports.jpg" alt="赣东学院第六届运动会获奖证书"></a>
+          <figcaption>第六届运动会 · 30 米混合持球迎面接力第三名（2026.10）</figcaption>
+        </figure>
+        <figure>
+          <a href="images/cert-putonghua.jpg" target="_blank"><img src="images/cert-putonghua.jpg" alt="普通话水平测试等级证书"></a>
+          <figcaption>普通话水平测试等级证书 · 二级甲等</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+  <footer>© 2026 徐子锐 · 本站由本人从零手写</footer>
+  <button id="topBtn" title="回到顶部">↑</button>
+
+<script src="script.js"></script>
+<script>
+// 打字机
+const roles = ['学习测绘工程…', '研究 AI 工具与 Agent…', '自学编程做网站…', '探索智能测绘…'];
+const typingEl = document.getElementById('typing');
+let ri = 0, ci = 0, deleting = false;
+(function typeLoop() {
+  const word = roles[ri];
+  typingEl.textContent = word.slice(0, ci);
+  if (!deleting && ci < word.length) { ci++; setTimeout(typeLoop, 110); }
+  else if (!deleting) { deleting = true; setTimeout(typeLoop, 1400); }
+  else if (ci > 0) { ci--; setTimeout(typeLoop, 45); }
+  else { deleting = false; ri = (ri + 1) % roles.length; setTimeout(typeLoop, 350); }
+})();
+// 鼠标星尘拖尾
+let mx = -500, my = -500, lastTrail = 0;
+addEventListener('mousemove', e => {
+  mx = e.clientX; my = e.clientY;
+  const now = performance.now();
+  if (now - lastTrail > 28) {
+    lastTrail = now;
+    const dot = document.createElement('div');
+    dot.className = 'trail-dot';
+    const size = 10 + Math.random() * 16;
+    dot.style.width = dot.style.height = size + 'px';
+    dot.style.left = (mx + (Math.random() - .5) * 14) + 'px';
+    dot.style.top = (my + (Math.random() - .5) * 14) + 'px';
+    document.body.appendChild(dot);
+    setTimeout(() => dot.remove(), 720);
+  }
+});
+// 技能条动画
+const barIO = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.style.width = e.target.dataset.w + '%'; });
+}, { threshold: .4 });
+document.querySelectorAll('.bar i').forEach(b => barIO.observe(b));
+// 回到顶部
+const topBtn = document.getElementById('topBtn');
+addEventListener('scroll', () => topBtn.classList.toggle('show', scrollY > 400));
+topBtn.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
+// 荣誉证书弹窗
+const certModal = document.getElementById('certModal');
+const openCert = e => { e.preventDefault(); certModal.classList.add('open'); };
+document.getElementById('certBtn').addEventListener('click', openCert);
+document.getElementById('certNav').addEventListener('click', openCert);
+document.getElementById('certClose').addEventListener('click', () => certModal.classList.remove('open'));
+certModal.addEventListener('click', e => { if (e.target === certModal) certModal.classList.remove('open'); });
+addEventListener('keydown', e => { if (e.key === 'Escape') certModal.classList.remove('open'); });
+// 留言板（本地版）
+const gbList = document.getElementById('gbList');
+const gbLoad = () => JSON.parse(localStorage.getItem('guestbook') || '[]');
+const gbRender = () => {
+  const items = gbLoad();
+  gbList.innerHTML = items.length ? '' : '<li class="gb-body">还没有留言，来做第一个吧。</li>';
+  items.forEach(it => {
+    const li = document.createElement('li');
+    const head = document.createElement('div'); head.className = 'gb-head';
+    head.textContent = it.name || '匿名访客';
+    const time = document.createElement('time'); time.textContent = it.time; head.appendChild(time);
+    const body = document.createElement('div'); body.className = 'gb-body'; body.textContent = it.text;
+    li.append(head, body); gbList.appendChild(li);
+  });
+};
+document.getElementById('gbSend').addEventListener('click', () => {
+  const text = document.getElementById('gbText').value.trim();
+  if (!text) { alert('先写点什么吧'); return; }
+  const items = gbLoad();
+  items.unshift({ name: document.getElementById('gbName').value.trim(), text, time: new Date().toLocaleString('zh-CN') });
+  localStorage.setItem('guestbook', JSON.stringify(items.slice(0, 50)));
+  document.getElementById('gbText').value = '';
+  gbRender();
+});
+gbRender();
+</script>
+</body>
+</html>
